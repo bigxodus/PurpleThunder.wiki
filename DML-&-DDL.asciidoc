@@ -26,10 +26,11 @@ ALTER TABLE tb_quest ADD PRIMARY KEY(quest_id);
 ALTER TABLE tb_quest MODIFY COLUMN quest_id BIGINT auto_increment;
 
 -- 업적 관련
-CREATE TABLE tb_archive( archive_id BIGINT NOT NULL, quest_id BIGINT, user_id BIGINT, start_tm DATETIME, end_tm DATETIME, content VARCHAR(4000), reg_tm DATETIME, edit_tm DATETIME);
+CREATE TABLE tb_archive( archive_id BIGINT NOT NULL, quest_id BIGINT NOT NULL, user_id BIGINT NOT NULL, start_tm DATETIME, end_tm DATETIME, content VARCHAR(4000), reg_tm DATETIME, edit_tm DATETIME);
 
 ALTER TABLE tb_archive ADD PRIMARY KEY(archive_id);
 ALTER TABLE tb_archive MODIFY COLUMN archive_id BIGINT AUTO_INCREMENT;
+
 ```
 
 
