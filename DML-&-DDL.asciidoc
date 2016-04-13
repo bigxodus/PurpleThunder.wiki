@@ -19,7 +19,6 @@ GRANT ALL PRIVILEGES ON thunders.* TO 'thn_test'@'%';
 == 테이블 생성
 
 ```
-
 -- 퀘스트 관련
 create table tb_quest( quest_id BIGINT NOT NULL, latitude BIGINT, longitude BIGINT, title VARCHAR(300), description VARCHAR(2000), REG_TM DATETIME, EDIT_TM DATETIME);
 
